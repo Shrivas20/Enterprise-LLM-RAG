@@ -1,0 +1,31 @@
+[project]
+name = "enterprise-llm-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shrivas20", email = "100528571+Shrivas20@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.44.19",
+    "fastapi>=0.165.1",
+    "glassflow-rius>=1.6.0",
+    "httpx>=0.29.0",
+    "jinja2>=3.1.6",
+    "langgraph>=1.2.25",
+    "pinecone>=10.3.0",
+    "psycopg[binary,pool]>=3.3.9",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[project.scripts]
+enterprise-llm-rag = "enterprise_llm_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"
